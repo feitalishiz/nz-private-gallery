@@ -1,75 +1,226 @@
-
 [
   {
-    "title": "Özel İçerik 01",
+    "title": "Özel Fotoğraf 01",
     "type": "foto",
     "month": "2026-11",
     "stars": 500,
-    "desc": "22 Kasım • İlk Koleksiyon",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/22"
   },
   {
-    "title": "Özel İçerik 02",
+    "title": "Özel Fotoğraf 02",
     "type": "foto",
     "month": "2026-11",
     "stars": 400,
-    "desc": "Kasım 2026",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/24"
   },
   {
-    "title": "Özel İçerik 03",
+    "title": "Özel Fotoğraf 03",
     "type": "foto",
     "month": "2026-11",
     "stars": 499,
-    "desc": "Kasım 2026",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/37"
   },
   {
-    "title": "Özel İçerik 04",
+    "title": "Özel Fotoğraf 04",
     "type": "foto",
     "month": "2026-11",
     "stars": 999,
-    "desc": "Kasım 2026",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/39"
   },
   {
-    "title": "Özel İçerik 05",
+    "title": "Özel Fotoğraf 05",
     "type": "foto",
     "month": "2026-11",
     "stars": 499,
-    "desc": "Kasım 2026",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/56"
   },
   {
-    "title": "Özel İçerik 06",
+    "title": "Özel Fotoğraf 06",
     "type": "foto",
     "month": "2026-11",
     "stars": 150,
-    "desc": "Kasım 2026",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/58"
   },
   {
-    "title": "Özel İçerik 07",
+    "title": "Özel Fotoğraf 07",
     "type": "foto",
     "month": "2026-11",
     "stars": 150,
-    "desc": "Kasım 2026",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/59"
   },
   {
-    "title": "Özel İçerik 08",
+    "title": "Özel Fotoğraf 08",
     "type": "foto",
     "month": "2026-11",
     "stars": 150,
-    "desc": "Kasım 2026",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/61"
   },
   {
-    "title": "Özel İçerik 09",
+    "title": "Özel Fotoğraf 09",
     "type": "foto",
     "month": "2026-11",
     "stars": 150,
-    "desc": "Kasım 2026",
+    "desc": "Kasım 2026 • İlk Koleksiyon",
     "url": "https://t.me/alaranazkeskin/62"
+  },
+  {
+    "title": "Özel Fotoğraf 01",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 250,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/69"
+  },
+  {
+    "title": "Özel Fotoğraf 02",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 250,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/70"
+  },
+  {
+    "title": "Özel Fotoğraf 03",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 150,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/73"
+  },
+  {
+    "title": "Özel Fotoğraf 04",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 199,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/74"
+  },
+  {
+    "title": "Özel Fotoğraf 05",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 250,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/75"
+  },
+  {
+    "title": "Özel Fotoğraf 06",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 250,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/85"
+  },
+  {
+    "title": "Özel Fotoğraf 07",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 300,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/86"
+  },
+  {
+    "title": "Özel Fotoğraf 08",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 300,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/87"
+  },
+  {
+    "title": "Özel Fotoğraf 09",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 500,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/88"
+  },
+  {
+    "title": "Özel Fotoğraf 10",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 300,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/94"
+  },
+  {
+    "title": "Özel Fotoğraf 11",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 250,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/111"
+  },
+  {
+    "title": "Özel Fotoğraf 12",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 499,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/112"
+  },
+  {
+    "title": "Özel Video 13",
+    "type": "video",
+    "month": "2026-12",
+    "stars": 49,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/122"
+  },
+  {
+    "title": "Özel Fotoğraf 14",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 99,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/124"
+  },
+  {
+    "title": "Özel Fotoğraf 15",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 299,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/125"
+  },
+  {
+    "title": "Özel Fotoğraf 16",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 77,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/130"
+  },
+  {
+    "title": "Özel Video 17",
+    "type": "video",
+    "month": "2026-12",
+    "stars": 199,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/133"
+  },
+  {
+    "title": "Özel Video 18",
+    "type": "video",
+    "month": "2026-12",
+    "stars": 399,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/134"
+  },
+  {
+    "title": "Özel Fotoğraf 19",
+    "type": "foto",
+    "month": "2026-12",
+    "stars": 999,
+    "desc": "Aralık 2026",
+    "url": "https://t.me/alaranazkeskin/143"
   }
 ]
